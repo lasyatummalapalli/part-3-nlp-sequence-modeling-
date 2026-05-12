@@ -1,0 +1,67 @@
+Sample Predictions - NLP Sentiment Classification Project
+
+Sample 1
+
+Customer Message:
+I need information about the payment process. My ticket number is 78732. Please respond as soon as possible.
+
+Actual Label:
+neutral
+
+Predicted Label:
+neutral
+
+--------------------------------------------------
+
+Sample 2
+
+Customer Message:
+I need information about the payment process.
+
+Actual Label:
+positive
+
+Predicted Label:
+positive
+
+--------------------------------------------------
+
+Sample 3
+
+Customer Message:
+The refund process was fast and convenient. I appreciate the quick response.
+
+Actual Label:
+neutral
+
+Predicted Label:
+neutral
+
+--------------------------------------------------
+
+Sample 4
+
+Customer Message:
+My refund is still pending and this experience is frustrating. My ticket number is 33927.
+
+Actual Label:
+negative
+
+Predicted Label:
+negative
+
+--------------------------------------------------
+
+Sample 5
+
+Customer Message:
+Please tell me how to update my account details.
+
+Actual Label:
+negative
+
+Predicted Label:
+negative
+
+--------------------------------------------------
+
